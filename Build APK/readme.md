@@ -17,7 +17,7 @@ I literally ask claude to make it and if you wanna any feature that it don't hav
 Just paste scripts into claude chat and ask whatever you desire <br>
 For me that is max i need from APKs i make <br>
 
-I had issue with vibration not working and turned out one script was missing something that gdevelop adds to APKs <br>
+I had issue with vibration not working and turns out one script was missing something that gdevelop adds to APKs <br>
 Or something like that whatever claude just added it and you can see it works https://zerox4.itch.io/calculator-zero <br>
 
 Icon used for APK is one you set in gdevelop <br>
