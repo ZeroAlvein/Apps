@@ -45,7 +45,10 @@ Only exception is autorun setting which is stored in registry
 In STACK tab in settings you have button to view that registry key  
 And trick is you can have multiple folders with Instant Stack so each key = different folder  
 Allowing you to set up multiple stacks if you need to (also you can have multiple stack icons in tray)  
-  
+Tray is also called notification area which is that part of taskbar with clock next to it  
+
+<img width="157" height="153" alt="image" src="https://github.com/user-attachments/assets/a39ac25b-19f2-4d18-9b12-25dc8f387f20" />
+
   
 ## 4 - Managing tabs  
   
@@ -157,12 +160,16 @@ This seem obvious by in cast it isn't
 
 See how i have tab 1 text aligned to right then 3 to left and 2 in center? Well i just added extra spaces in name  
 HAXOR  
+
+If you right click task bar and choose settings then scroll down little more than half way trough window that opens  
+You will see under Taskbar Notification area "Select which icons appear on the taskbar"  
+This will allow you to toggle Instant Stack to be always visible  
   
 
 ## 8 - Compiling and .exe  
 
 For it to work you just need Instant Stack.exe then put it in some folder and just run it  
-Go to STAKC tab to show it in tray area or read section #7 for putting it left from tray area like i did  
+Go to STACK tab to show it in tray area or read section #7 for putting it left from tray area like i did  
 
 You can also compile it yourself almost all files are in Instant Stack COMPILE.zip  
 Only thing that is missing there is zig which will be downloaded automatically (to tools folder) once you run BUILD.bat  
