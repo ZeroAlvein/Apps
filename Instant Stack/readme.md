@@ -164,6 +164,12 @@ HAXOR
 If you right click task bar and choose settings then scroll down little more than half way trough window that opens  
 You will see under Taskbar Notification area "Select which icons appear on the taskbar"  
 This will allow you to toggle Instant Stack to be always visible  
+
+Also notice how i added 0 or Z to some shortcuts to force them to be at beginning or end of the list of icons  
+This way stuff i use the most is always either at beginning or start of the list  
+I did ask claude and it is possible to manually arrange icons like add such feature  
+But i am fine with adding numbers to icons or Z  
+If you would want such feature just ask claude
   
 
 ## 8 - Compiling and .exe  
