@@ -179,4 +179,8 @@ You can put your own icons in src folder as well as give to some AI BUILD.bat an
 And then ask something like "i wanna have option to set fixed stack position" or "add select language and add different languages"  
 Whatever you can think of so have fun with it  
 
+After compiling is done Instant Stack.exe lands in dist folder and you can move it to its own folder  
+Also console window will just close automatically and only stay open if there will be any errors  
+
+
 # ENJOY <('.'< )
