@@ -110,7 +110,7 @@ Hide shortcut icons will hide all shortcuts in that folder
 
 ## 6 - STACK tab  
 
-Open folders in stack
+Open folders in stack  
 <img width="780" height="527" alt="image" src="https://github.com/user-attachments/assets/990b7843-5d91-4d2b-8d6c-9954a86f18f3" />
 
 
