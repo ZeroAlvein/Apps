@@ -155,7 +155,7 @@ Then keep Start with Windows switch ON
 There will be Instant Stack.exe process running in processes so if you wanna move folder with Instant Stack or delete it  
 Then either use Quit Instant Stack button in settings or ctrl + alt + delete and kill Instant Stack.exe  
 
-This seem obvious but in cast it isn't  
+This seems obvious but in case it isn't  
 <img width="765" height="134" alt="image" src="https://github.com/user-attachments/assets/24acc843-1e71-466b-9e60-7d7a9d7a4413" />
 
 See how i have tab 1 text aligned to right then 3 to left and 2 in center? Well i just added extra spaces in name  
