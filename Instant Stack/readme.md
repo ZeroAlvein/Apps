@@ -58,7 +58,7 @@ And now you can mess around with your stack as you wish to find out what is what
 Heck even duplicate Instant Stack folder and run duplicate and mess it up while keeping original copy  
 Since it allows multiple instances and all are independent  
 
-<img width="809" height="592" alt="image" src="https://github.com/user-attachments/assets/a3d7f38e-2808-4b13-9fa9-ba7976eb36fd" />
+<img width="809" height="592" alt="image" src="https://github.com/user-attachments/assets/6232d7de-b5cc-46c1-acbe-51d5c3d881fb" />
   
 Under TABS tab you see 2 arrows they are visible only if your tabs don't fit that preview window below it  
 And are used to shift view left and right to show other tabs  
@@ -97,7 +97,7 @@ Then click on some icon or outside of stack so it closes THEN when you open stac
 ## 5 - ICONS tab  
   
 This tab is meant to control how icons are displayed in stakc  
-<img width="775" height="558" alt="image" src="https://github.com/user-attachments/assets/0bc8e7b5-8452-40b7-913d-523beaa99d20" />
+<img width="775" height="558" alt="image" src="https://github.com/user-attachments/assets/9c636ccd-94d9-4a71-9399-11365cbc6d72" />
   
 Here only confusing parts are
 Hide extensions will work only for file extensions but not for shortcut extensions so it will not affect Paint.lnk  
@@ -109,11 +109,13 @@ Hide shortcut icons will hide all shortcuts in that folder
 
 
 ## 6 - STACK tab  
-  
-<img width="780" height="527" alt="image" src="https://github.com/user-attachments/assets/17a62e82-e703-4236-889d-8d5cdc701ead" />
 
-Here interesting setting is when you click on folder or shortcut to folder in stack do you want to open it in stack or explorer  
-I set mine to open with LMB and RMB otherwise if i left click it opens in explorer  
+Open folders in stack
+<img width="780" height="527" alt="image" src="https://github.com/user-attachments/assets/990b7843-5d91-4d2b-8d6c-9954a86f18f3" />
+
+
+You can set it never and folders will open in explorer (exploer window will op up) or set it to always or key comobo and they will open in stack   
+I set mine to open with LMB + RMB combo otherwise if i just left click them they will open in new explorer window 
 
 And here pro tip  
 As you see you can make Instant Stack appear in tray area and it will be new icon per folder  
