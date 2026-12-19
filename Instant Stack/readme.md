@@ -18,20 +18,10 @@ Each with their own files
 
 You may ask but why not just use folders with shortcuts to other folders in it?  
 Let me put it this way  
-Use folders for 1 day and use Instant Stack for 1 day and decide your self which is easier to manage  
+Use folders for 1 day and use Instant Stack for 1 day and decide yourself which is better to use  
 
 Anyway thx to Standalone Stack 2 i kept my desktop totally empty using my desktop only as purgatory for files  
 But i would advise not to use Instant Stack as file browser but more like quick access to apps/folders  
-
-You can download Instant Stack COMPILE.zip which have almost everything you need to compile it yourself  
-Only thing missing is zig in tools folder but that is on purpose  
-Just run BUILD.bat and on 1st run zig will be downloaded to tools folder (it takes around 5 mins)  
-Then it will compile Instant Stack.exe into dist folder  
-Any following build will take like 10-20 secs  
-
-And if you wanna more features or change something just drop BUILD.bat and main.cpp (its in src folder) into AI chat box  
-Then just ask whatever you want for example you could add to it [Rocket Dock](https://www.youtube.com/watch?v=-R-pKDX-a7c) functionality  
-But also ask for ability to arrange icons in tabs as you please instead of forcing alpha-numeric order
 
   
 ## 2 - Tabs section in stack  
@@ -85,7 +75,7 @@ Click on tab to adjust its values like name size colors and stuff
 You have Add Remove button which do what they say but also <- Left Right -> buttons which allows you to move tabs left and right  
 
 On right under preview box Preload tab button when its red its enabled when its not red its disabled  
-Preloading helps load tab icons faster BUT its already absurdly fast and it have little difference  
+Preloading helps load tab icons faster BUT its already absurdly fast (i would dare to say INSTNAT) and it have little difference  
 But if you use external drives or network drives then this actually will help load them faster  
 General tip -> in 99% cases you don't need it  
 
@@ -96,53 +86,48 @@ Yet be aware invisible tabs are still clickable
 If you select different tab it show its index number under Add button (this is my 6th tab)  
 <img width="773" height="193" alt="image" src="https://github.com/user-attachments/assets/b10e97fe-e744-4d4c-b2a1-1c9aa857abea" />
 
-Some settings are general for all tabs but some are per tab with ability to surpass it  
-(For example Tabs style is general for all tabs  
-And keep it mind its for tabs in tabs row where most settings here affect how stuff look in this exact tab)  
+Some settings are general for all tabs but some are per tab with ability to surpass them  
+For example Tabs style is general for all tabs  
+And keep it mind its for tabs in tabs row where most settings here affect how stuff look in this exact tab  
 But Tab color is per tab  
 That is why you see some names of settings have "Tabs" indicating its for all tabs and some have "Tab" indicating its for selected tab  
 And we can totally make each tab have its own background and text color  
 Yet selected font itself is shared per all tabs (you can select fonts from your windows font list or hit + button to add your own from file)  
 <img width="810" height="596" alt="image" src="https://github.com/user-attachments/assets/59780a47-c462-4daa-b862-9736c7dca85d" />
 
-Tab width will work per tab  
+Tab width will work per tab and affect tabs on top themselves  
 Fit to name - will fit tab to tab names no matter their length ignoring fixed width (numbers right from it)  
-Fixed width - will make tab width you set in fixed width rgiht from it  
+Fixed width - will make tab width you set in fixed width left from it  
 Limit to fixed width - will set width of tab to name but will not exceed fixed width (in that case it will be like LongName...)   
-<img width="375" height="138" alt="image" src="https://github.com/user-attachments/assets/1de6513b-0eb2-4f31-8e70-e5599ba7fc53" />
+<img width="485" height="123" alt="image" src="https://github.com/user-attachments/assets/a6116368-9bee-4a40-aa4f-8676023e1db1" />
   
-Where these settings are to supress other tabs settings and use tab 1 settings    
-<img width="386" height="75" alt="image" src="https://github.com/user-attachments/assets/2ece1244-f02c-4175-abb5-db643bf2d0db" />
-  
-Preload tab - is meant to load this tab as soon as possible and keep it in memory  
-Cost is low but if you gonna have tons of tabs with tons of icons it can become demanding  
-So best option is to preload tabs you mostly use while they will still open fast anyway  
-Remember last tab - is used when you open your stack and switch to other tab  
-Then click on some icon or outside of stack so it closes THEN when you open stack again it will open on last tab you was in  
-<img width="210" height="76" alt="image" src="https://github.com/user-attachments/assets/3bc381d7-0153-4742-b796-635cb5c12377" />
-  
+Where these toggle switches are to supres other tabs settings and use tab 1 settings   
+Which will allows to have different colors on all tabs for example  
+<img width="781" height="527" alt="image" src="https://github.com/user-attachments/assets/68fdf3bb-81b5-4a25-8a7d-6b8d2da81835" />
+    
   
 ## 5 - ICONS tab  
   
 This tab is meant to control how icons are displayed in stakc  
-<img width="775" height="558" alt="image" src="https://github.com/user-attachments/assets/9c636ccd-94d9-4a71-9399-11365cbc6d72" />
+<img width="771" height="525" alt="image" src="https://github.com/user-attachments/assets/91136aea-4a5e-4f23-907f-622b1fe1dd3c" />
   
-Here only confusing parts are
 Hide extensions will work only for file extensions but not for shortcut extensions so it will not affect Paint.lnk  
-Hide shortcuts .lnk  
+Hide shortcuts .lnk will hide extensions from shortcuts  
 Hide shortcut marks will hide this arrows you see in bottom left of each shortcut  
 <img width="183" height="180" alt="image" src="https://github.com/user-attachments/assets/739f0957-0252-4670-a899-0a3572335163" />
 
-Hide shortcut icons will hide all shortcuts in that folder  
+Hide shortcut icons will hide all shortcuts  
+
+These settings in Icons tab i wanna to be global  
+But you could ask AI to make each tab have their own Icons settings  
 
 
 ## 6 - STACK tab  
 
 Open folders in stack  
-<img width="780" height="527" alt="image" src="https://github.com/user-attachments/assets/990b7843-5d91-4d2b-8d6c-9954a86f18f3" />
+<img width="770" height="524" alt="image" src="https://github.com/user-attachments/assets/18bebbb0-e3d2-4210-a8e0-58beb1358592" />
 
-
-You can set it never and folders will open in explorer (exploer window will op up) or set it to always or key comobo and they will open in stack   
+You can set it never and folders will open in explorer (exploer window will open up) or set it to always or key comobo and they will open in stack   
 I set mine to open with LMB + RMB combo otherwise if i just left click them they will open in new explorer window 
 
 And here pro tip  
@@ -156,9 +141,8 @@ BTW pointer is that little arrow
 
 ## 7 - Tips and tricks  
 
-Remember in TABS tab you have 4 toggle switches to use same settings on all tabs  
 You now should be aware you can have Instant Stack in tray area but on all my screenshot you see i have it left from tray area  
-You right click taskbar and choose "tools bars" (should be on top) and just add new one  
+To get it there you right click taskbar and choose "tools bars" (should be on top) and just add new one  
   
 Now i go to some folder i am not gonna touch (for example Instant Stack folder is good for it) create in it new folder  
 And while i am in editing its name i hold LEFT ALT and on numpad (keys right from arrows) i press 0 1 6 0 then release LEFT ALT  
@@ -186,10 +170,10 @@ There will be Instant Stack.exe process running in processes so if you wanna mov
 Then either use Quit Instant Stack button in settings or ctrl + alt + delete and kill Instant Stack.exe  
 
 This seems obvious but in case it isn't  
-<img width="765" height="134" alt="image" src="https://github.com/user-attachments/assets/24acc843-1e71-466b-9e60-7d7a9d7a4413" />
+<img width="786" height="223" alt="image" src="https://github.com/user-attachments/assets/ea4d1e59-1d57-44bc-b548-406af58117a4" />
 
-See how i have tab 1 text aligned to right then 3 to left and 2 in center? Well i just added extra spaces in name  
-HAXOR  
+See how i have tabs 2 to 4 have different alignment for their 1 2 3 texts?  
+I simply added spaces before and/or after text in Tab name box
 
 If you right click task bar and choose settings then scroll down little more than half way trough window that opens  
 You will see under Taskbar Notification area "Select which icons appear on the taskbar"  
@@ -204,19 +188,24 @@ If you would want such feature just ask claude
 
 ## 8 - Compiling and .exe  
 
-For it to work you just need Instant Stack.exe then put it in some folder and just run it  
+You just need Instant Stack.exe then put it in some folder and just run it  
 Go to STACK tab to show it in tray area or read section #7 for putting it left from tray area like i did  
 
-You can also compile it yourself almost all files are in Instant Stack COMPILE.zip  
-Only thing that is missing there is zig which will be downloaded automatically (to tools folder) once you run BUILD.bat  
-It can take few mins to download but after that any build you will make will take something between 10-20 secs  
+You can also download Instant Stack COMPILE.zip which have almost everything you need to compile it yourself  
+Only thing missing is zig in tools folder but that is on purpose cause zig takes 100 mb +/-  
+Just run BUILD.bat and on 1st run zig will be downloaded to tools folder (it takes around 5 mins)  
+Then it will compile Instant Stack.exe into dist folder  
+Any following build will take like 10-20 secs  
+If everything went good then after build console window will just close itself  
+Otherwise if any errors window will stay open displaying exact errors  
+
+And if you wanna more features or change something just drop BUILD.bat and main.cpp (its in src folder) into AI chat box  
+Then just ask whatever you want for example you could add to it [Rocket Dock](https://www.youtube.com/watch?v=-R-pKDX-a7c) functionality  
+But also ask for ability to arrange icons in tabs as you please instead of forcing alpha-numeric order
 
 You can put your own icons in src folder as well as give to some AI BUILD.bat and main.cpp which is in src folder  
 And then ask something like "i wanna have option to set fixed stack position" or "add select language and add different languages"  
-Whatever you can think of so have fun with it  
-
-After compiling is done Instant Stack.exe lands in dist folder and you can move it to its own folder  
-Also console window will just close automatically and only stay open if there will be any errors  
+Whatever you can think of so have fun with it   
 
 
 # ENJOY <('.'< )
