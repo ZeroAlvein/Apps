@@ -9,32 +9,49 @@ So i used claude to build me version i wanted which is ultra lightweight and fas
   
 Magic behind it is that you have one icon you click which temporally opens chat stack of icons  
 Think of it like folders on android  
-<img width="945" height="571" alt="image" src="https://github.com/user-attachments/assets/d9231766-ed79-4f42-a820-7a9ab6884c3b" />  
+<img width="900" height="554" alt="image" src="https://github.com/user-attachments/assets/3b02802c-5526-4594-9eb6-67a99b4aac81" />
 
-With Tabs you see on top you can have access to multiple folders at once  
+With Tabs you see on top you can quickly access multiple folders at once  
 Each with their own files  
-<img width="919" height="392" alt="image" src="https://github.com/user-attachments/assets/712c71ef-cdb4-4db4-b967-fc60f6406da8" />  
+<img width="903" height="373" alt="image" src="https://github.com/user-attachments/assets/fb970d90-c358-45d7-9967-e21812eb7b0d" />
   
-Thx to it Standalone Stack 2 i kept my desktop totally empty using it only as purgatory for files  
-But i would advise not to use it as file browser but more like quick access to apps/folders  
+
+You may ask but why not just use folders with shortcuts to other folders in it?  
+Let me put it this way  
+Use folders for 1 day and use Instant Stack for 1 day and decide your self which is easier to manage  
+
+Anyway thx to Standalone Stack 2 i kept my desktop totally empty using my desktop only as purgatory for files  
+But i would advise not to use Instant Stack as file browser but more like quick access to apps/folders  
+
+You can download Instant Stack COMPILE.zip which have almost everything you need to compile it yourself  
+Only thing missing is zig in tools folder but that is on purpose  
+Just run BUILD.bat and on 1st run zig will be downloaded to tools folder (it takes around 5 mins)  
+Then it will compile Instant Stack.exe into dist folder  
+Any following build will take like 10-20 secs  
+
+And if you wanna more features or change something just drop BUILD.bat and main.cpp (its in src folder) into AI chat box  
+Then just ask whatever you want for example you could add to it [Rocket Dock](https://www.youtube.com/watch?v=-R-pKDX-a7c) functionality  
+But also ask for ability to arrange icons in tabs as you please instead of forcing alpha-numeric order
 
   
 ## 2 - Tabs section in stack  
   
 Once you open stack on top you will see tabs section  
-<img width="919" height="51" alt="image" src="https://github.com/user-attachments/assets/76cebb62-ddce-4964-8164-7444fc523a66" />
+<img width="902" height="32" alt="image" src="https://github.com/user-attachments/assets/5ccdb420-9226-4aec-96a1-9242d826458b" />
 
 Going from left to right 1st you see Up arrow which takes you one folder up from your current folder
 Right from it are your Tabs which you can click to view different folders  
-Right from it if not all of your tabs fit tabs section you will see <- -> Left and Right arrows to shift tabs you see  
-Next is Refresh icon which will refresh all icons you see right now (useful if you change icon for shortcut)  
-And next to Instant Stack.exe you will have iconcache.bin which holds data of icons in your folders to load them faster  
-Delete it to force refresh all icons in all tabs if refresh button don't work  
+Right from it if all tabs can't fit tabs section you will see <- -> Left and Right arrows to shift tabs you see  
+Next is Refresh icon which will refresh all icons you see right now (useful if you change shortcut icon)  
 Right from it we have Show more icon which is grayed out if all your icons fit current tab  
 But if not it will allow you to show rest of icons from your folder in current tab  
-Next Open in explorer which opens current folder in which you are in file explorer window  
-Hand for adding/removing icons from your tabs or renaming them  
+Next Open in explorer which opens current folder in which you are in explorer window  
 And in far right we have Settings button which i bet you did not guess it opens settings window  
+
+Next to Instant Stack.exe you will have iconcache.bin which holds data of icons in your tabs to load them faster  
+Delete it to force refresh all icons in all tabs if refresh button don't work  
+<img width="359" height="145" alt="image" src="https://github.com/user-attachments/assets/7a91d283-e1ab-49fd-b1de-6270892484cd" />
+
   
   
 ## 3 - Settings  
@@ -47,7 +64,7 @@ And trick is you can have multiple folders with Instant Stack so each key = diff
 Allowing you to set up multiple stacks if you need to (also you can have multiple stack icons in tray)  
 Tray is also called notification area which is that part of taskbar with clock next to it  
 
-<img width="157" height="153" alt="image" src="https://github.com/user-attachments/assets/a39ac25b-19f2-4d18-9b12-25dc8f387f20" />
+<img width="253" height="111" alt="image" src="https://github.com/user-attachments/assets/a45df434-2192-4f12-ad98-8b83ef68a02b" />
 
   
 ## 4 - Managing tabs  
@@ -58,24 +75,35 @@ And now you can mess around with your stack as you wish to find out what is what
 Heck even duplicate Instant Stack folder and run duplicate and mess it up while keeping original copy  
 Since it allows multiple instances and all are independent  
 
-<img width="809" height="592" alt="image" src="https://github.com/user-attachments/assets/6232d7de-b5cc-46c1-acbe-51d5c3d881fb" />
+<img width="803" height="584" alt="image" src="https://github.com/user-attachments/assets/9e5ace6f-aa1e-48b3-8cef-cef8d92e8f22" />
   
-Under TABS tab you see 2 arrows they are visible only if your tabs don't fit that preview window below it  
+Under TABS tab you see 2 arrows they are visible only if your tabs don't fit that preview box below it  
 And are used to shift view left and right to show other tabs  
 
-That preview section where you see your tabs is not only a preview but here you actually manage your tabs  
+That preview section where you see your tabs is not only a preview but here you actually click on tab you wannaa manage  
 Click on tab to adjust its values like name size colors and stuff  
 You have Add Remove button which do what they say but also <- Left Right -> buttons which allows you to move tabs left and right  
+
+On right under preview box Preload tab button when its red its enabled when its not red its disabled  
+Preloading helps load tab icons faster BUT its already absurdly fast and it have little difference  
+But if you use external drives or network drives then this actually will help load them faster  
+General tip -> in 99% cases you don't need it  
+
+Between Right > and Preload tab buttons you see 2 sliders one for Tabs other for text  
+They are opacity sliders so if you have only one tab you can decrease tab and text opacity to 0 to not see any tab at all  
+Yet be aware invisible tabs are still clickable  
   
-If you select different tab it reflects its index number under Add button (this is my 5th tab)  
-<img width="776" height="150" alt="image" src="https://github.com/user-attachments/assets/85a3ff39-673a-4bd8-86b8-84b4d4aff638" />
+If you select different tab it show its index number under Add button (this is my 6th tab)  
+<img width="773" height="193" alt="image" src="https://github.com/user-attachments/assets/b10e97fe-e744-4d4c-b2a1-1c9aa857abea" />
 
 Some settings are general for all tabs but some are per tab with ability to surpass it  
-For example Tabs style is general for all tabs  
+(For example Tabs style is general for all tabs  
+And keep it mind its for tabs in tabs row where most settings here affect how stuff look in this exact tab)  
 But Tab color is per tab  
 That is why you see some names of settings have "Tabs" indicating its for all tabs and some have "Tab" indicating its for selected tab  
-And we can totally make each tab have its own background and text color 
-<img width="766" height="364" alt="image" src="https://github.com/user-attachments/assets/81da34ed-e671-43e5-8f7d-f9210ed1886f" /> 
+And we can totally make each tab have its own background and text color  
+Yet selected font itself is shared per all tabs (you can select fonts from your windows font list or hit + button to add your own from file)  
+<img width="810" height="596" alt="image" src="https://github.com/user-attachments/assets/59780a47-c462-4daa-b862-9736c7dca85d" />
 
 Tab width will work per tab  
 Fit to name - will fit tab to tab names no matter their length ignoring fixed width (numbers right from it)  
