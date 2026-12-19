@@ -94,13 +94,20 @@ That is why you see some names of settings have "Tabs" indicating its for all ta
 And we can totally make each tab have its own background and text color  
 Yet selected font itself is shared per all tabs (you can select fonts from your windows font list or hit + button to add your own from file)  
 <img width="810" height="596" alt="image" src="https://github.com/user-attachments/assets/59780a47-c462-4daa-b862-9736c7dca85d" />
-
-Tab width will work per tab and affect tabs on top themselves  
-Fit to name - will fit tab to tab names no matter their length ignoring fixed width (numbers right from it)  
+  
+Layout determines shape of stack bubble which by default is set to manual  
+Which takes amount of columns and rows from setting below it  
+<img width="383" height="82" alt="image" src="https://github.com/user-attachments/assets/d640befe-0133-4678-8e95-28345cb2cf07" />
+  
+However you have option to set it to adjust automatically to horizontal rectangle or square  
+<img width="386" height="107" alt="image" src="https://github.com/user-attachments/assets/e8aea85e-95c1-42ee-8149-d521a0394cbf" />
+  
+Tab width will work per tab and affect tabs on top of stack  
+Fit to name - will fit tab to tab names no matter their length ignoring fixed width (number left from it)  
 Fixed width - will make tab width you set in fixed width left from it  
 Limit to fixed width - will set width of tab to name but will not exceed fixed width (in that case it will be like LongName...)   
 <img width="485" height="123" alt="image" src="https://github.com/user-attachments/assets/a6116368-9bee-4a40-aa4f-8676023e1db1" />
-  
+
 Where these toggle switches are to supres other tabs settings and use tab 1 settings   
 Which will allows to have different colors on all tabs for example  
 <img width="781" height="527" alt="image" src="https://github.com/user-attachments/assets/68fdf3bb-81b5-4a25-8a7d-6b8d2da81835" />
