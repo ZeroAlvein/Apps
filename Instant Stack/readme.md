@@ -1,7 +1,9 @@
-# Instant Stack
-A tool to help you organize shortcuts/folders you use the most
+# Instant Stack  
+A tool to help you organize shortcuts/folders you use the most  
+  
+<img width="1057" height="598" alt="IS" src="https://github.com/user-attachments/assets/9beaa7ab-7670-454e-9a8d-50a917bde8e1" />
 
-
+  
 ## 1 - Overview  
 I was using [Standalone Stack 2](https://www.youtube.com/watch?v=TSQeXKU3KaY) for years to keep my desktop empty and speed up my workflow  
 But its kinda slow and was missing tabs to view different folders  
