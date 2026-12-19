@@ -167,12 +167,13 @@ If you wanna improve speed at which it 1st start (which is absurdly fast compare
 Then keep Start with Windows switch ON  
 
 There will be Instant Stack.exe process running in processes so if you wanna move folder with Instant Stack or delete it  
-Then either use Quit Instant Stack button in settings or ctrl + alt + delete and kill Instant Stack.exe  
+Then either use Quit Instant Stack button in settings or ctrl + alt + delete and kill Instant Stack.exe process  
+If you have Instant Stack in tray then simple right click it > exit  
 
 This seems obvious but in case it isn't  
 <img width="786" height="223" alt="image" src="https://github.com/user-attachments/assets/ea4d1e59-1d57-44bc-b548-406af58117a4" />
 
-See how i have tabs 2 to 4 have different alignment for their 1 2 3 texts?  
+See how i have tabs 2 to 4 with different alignment for their 1 2 3 texts?  
 I simply added spaces before and/or after text in Tab name box
 
 If you right click task bar and choose settings then scroll down little more than half way trough window that opens  
@@ -183,7 +184,7 @@ Also notice how i added 0 or Z to some shortcuts to force them to be at beginnin
 This way stuff i use the most is always either at beginning or start of the list  
 I did ask claude and it is possible to manually arrange icons like add such feature  
 But i am fine with adding numbers to icons or Z  
-If you would want such feature just ask claude
+If you would want such feature just ask AI to implement it
   
 
 ## 8 - Compiling and .exe  
@@ -203,6 +204,8 @@ And if you wanna more features or change something just drop BUILD.bat and main.
 Then just ask whatever you want for example you could add to it [Rocket Dock](https://www.youtube.com/watch?v=-R-pKDX-a7c) functionality  
 But also ask for ability to arrange icons in tabs as you please instead of forcing alpha-numeric order
 
+And keep in mind generally AI should only require main.cpp but it won't hurt to show it BUILD.bat 
+ 
 You can put your own icons in src folder as well as give to some AI BUILD.bat and main.cpp which is in src folder  
 And then ask something like "i wanna have option to set fixed stack position" or "add select language and add different languages"  
 Whatever you can think of so have fun with it   
