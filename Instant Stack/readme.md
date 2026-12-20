@@ -141,6 +141,11 @@ And here pro tip
 As you see you can make Instant Stack appear in tray area and it will be new icon per folder  
 For example you can have "Instant Stack" folder and another "Instant StackGames" folder  
 Both of them will have their own settings and their own tray icon and unique registry key for starting with windows  
+
+Remember last tab setting remembers on which tab you was when stack was closed  
+So looking at my above screenshots i opened something in Games tab so stack closed  
+Now i click on Instant Stack again and by default it should open on tab Zero  
+But if i would toggle remember last tab to ON then stack would open on Games tab cause that was last tab on which i was  
   
 BTW pointer is that little arrow  
 <img width="156" height="151" alt="image" src="https://github.com/user-attachments/assets/d388086e-bf66-4d48-8495-998f69508f04" />
