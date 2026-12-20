@@ -1,5 +1,5 @@
 # Instant Stack  
-A tool to help you get quick access to shortcuts/folders you use the most  
+A tool to help you get quick access to shortcuts/folders/files you use the most  
   
 <img width="916" height="583" alt="IS" src="https://github.com/user-attachments/assets/37dcac1f-8565-4763-a8ba-6cff3bd3ea93" />
 
