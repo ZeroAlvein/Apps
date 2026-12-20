@@ -15,22 +15,13 @@ Which hold different apps/shortcuts/folders/files
 I was using [Standalone Stack 2](https://www.youtube.com/watch?v=TSQeXKU3KaY) for years to keep my desktop empty and speed up my workflow  
 But its kinda slow and was missing tabs to view different folders  
 So i used claude to build me version i wanted which is ultra lightweight and fast and have tabs  
-  
-Magic behind it is that you have one icon you click which temporally opens chat stack of icons  
-Think of it like folders on android  
-<img width="900" height="554" alt="image" src="https://github.com/user-attachments/assets/3b02802c-5526-4594-9eb6-67a99b4aac81" />
-
-With Tabs you see on top you can quickly access multiple folders at once  
-Each with their own files  
-<img width="903" height="373" alt="image" src="https://github.com/user-attachments/assets/fb970d90-c358-45d7-9967-e21812eb7b0d" />
-  
-
+    
 You may ask but why not just use folders with shortcuts to other folders in it?  
 Let me put it this way  
 Use folders for 1 day and use Instant Stack for 1 day and decide yourself which is better to use  
 
 Anyway thx to Standalone Stack 2 i kept my desktop totally empty using my desktop only as purgatory for files  
-But i would advise not to use Instant Stack as file browser but more like quick access to apps/folders  
+But i would advise not to use Instant Stack as file browser but more like quick access to apps/shortcuts/folders/files  
 
   
 ## 2 - Tabs section in stack  
