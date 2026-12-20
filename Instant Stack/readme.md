@@ -1,7 +1,7 @@
 # Instant Stack  
 A tool to help you organize shortcuts/folders you use the most  
   
-<img width="1057" height="598" alt="IS" src="https://github.com/user-attachments/assets/9beaa7ab-7670-454e-9a8d-50a917bde8e1" />
+<img width="916" height="583" alt="IS" src="https://github.com/user-attachments/assets/37dcac1f-8565-4763-a8ba-6cff3bd3ea93" />
 
   
 ## 1 - Overview  
