@@ -2,8 +2,15 @@
 A tool to help you get quick access to apps/shortcuts/folders/files you use the most  
   
 <img width="916" height="583" alt="IS" src="https://github.com/user-attachments/assets/37dcac1f-8565-4763-a8ba-6cff3bd3ea93" />
-
   
+Think like folders on your phone where you group app into folder and it opens bubble (stack) with multiple icons    
+<img width="624" height="224" alt="image" src="https://github.com/user-attachments/assets/6f0422ed-19a1-40c6-94e2-066abfe95445" />
+  
+But Instant Stack have tabs which allow you to view in such bubble different folders of your choosing  
+Which hold different apps/shortcuts/folders/files  
+<img width="903" height="373" alt="image" src="https://github.com/user-attachments/assets/12703e60-eb0b-4abd-a135-9809f73adbbc" />
+  
+
 ## 1 - Overview  
 I was using [Standalone Stack 2](https://www.youtube.com/watch?v=TSQeXKU3KaY) for years to keep my desktop empty and speed up my workflow  
 But its kinda slow and was missing tabs to view different folders  
