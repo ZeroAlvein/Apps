@@ -209,7 +209,7 @@ You just need Instant Stack.exe then put it in some folder and just run it
 Go to STACK tab to show it in tray area or read section #7 for putting it left from tray area like i did  
 
 You can also download Instant Stack COMPILE.zip which have almost everything you need to compile it yourself  
-Only thing missing is zig in tools folder but that is on purpose cause zig takes 100 mb +/-  
+Only thing missing is zig in tools folder but that is on purpose cause zig takes 350 mb +/-  
 Just run BUILD.bat and on 1st run zig will be downloaded to tools folder (it takes around 5 mins)  
 Then it will compile Instant Stack.exe into dist folder  
 Any following build will take like 10-20 secs  
