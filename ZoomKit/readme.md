@@ -8,6 +8,9 @@ On 1st run it will create settings.ini next to it which will hold all settings Z
 
 <img width="1872" height="759" alt="image" src="https://github.com/user-attachments/assets/1a1bafc0-6050-4c2c-b7d4-494749f06b8c" />
 
+This is heaveily based on [ZoomIt](https://learn.microsoft.com/en-us/windows/powertoys/zoomit)  
+I did not need recording or countdown so i did not ask claude to add them but you can  
+Just drop BUILD.bat and main.cpp from COMPILE zip into claude chat and ask whatever you want  
 
 # App  
 When you launch ZoomKit nothing will show up run it again and settings window will pop up  
