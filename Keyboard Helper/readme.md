@@ -23,4 +23,6 @@ Compiled Keyboard Helper.exe will land in dist folder
 <img width="401" height="619" alt="2026-12-26_15_29_fGCm5yIIVp_explorer" src="https://github.com/user-attachments/assets/4c3aeae6-b6e9-4c51-afff-598519686731" />
 
 
+Made with Claude AI  
+
 # Enjoy <('.'< )
