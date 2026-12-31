@@ -8,5 +8,6 @@ You can change size by pressing 1 and 2
 If you wanna compile it yourself then just download PNG and ICO Converter COMPILE.zip  
 Run BUILD.bat and on 1st run it will download zig into tools folder which can take few minutes  
 Any following build will take like 5-10 secs  
+After successful build .exe will land in dist folder  
 
 Made by using claude AI
