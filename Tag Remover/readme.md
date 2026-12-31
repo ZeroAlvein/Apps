@@ -1,7 +1,7 @@
 # Tag Remover
 Is a simple tool to remove all tags including artwork from mp3 files you dropped into the app window  
 
-You only need Tag Remover.exe
+You only need Tag Remover.exe  
 On 1st run settings.ini will be create next to it which hold window position and size
 
 If you wanna compile it yourself then just download Tag Remover COMPILE.zip  
