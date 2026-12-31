@@ -9,4 +9,4 @@ Run BUILD.bat and on 1st run it will download zig into tools folder which can ta
 Any following build will take like 5-10 secs  
 After successful build .exe will land in dist folder
 
-Made by using claude AI
+Made with claude AI
